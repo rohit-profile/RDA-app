@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#eef2f7;color:#182b45}
+header{background:linear-gradient(110deg,#182b45 60%,#00848a);color:#fff;padding:22px 24px}header h1{margin:0;font-size:24px}header p{margin:4px 0 0;opacity:.8}
+main{max-width:1100px;margin:20px auto;padding:0 14px}section{background:#fff;border-radius:14px;padding:20px;margin-bottom:18px;box-shadow:0 4px 18px #182b4514}
+h2{margin:0 0 14px;font-size:18px;color:#0277ab}.drop{display:block;border:2px dashed #0277ab;border-radius:12px;padding:34px;text-align:center;cursor:pointer;background:#f5fbfe}
+.drop.over{background:#dff1fa}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+label{font-size:13px;font-weight:600;display:block}input:not([type=checkbox]):not([type=file]),select{width:100%;margin-top:4px;padding:9px;border:1px solid #c5d0dd;border-radius:8px;font:inherit}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}.card{border:1px solid #dbe3ec;border-radius:10px;padding:10px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.pair img,.add{width:100%;height:120px;border-radius:8px;object-fit:contain;background:#f2f4f6}
+.add{display:flex;align-items:center;justify-content:center;border:2px dashed #8a99a8;cursor:pointer;overflow:hidden;text-align:center;font-size:13px}.add img{height:100%;border:0}
+button{border:0;border-radius:9px;padding:11px 20px;font:600 14px Segoe UI,Arial;color:#fff;background:#0277ab;cursor:pointer;margin:6px 6px 0 0}
+button.ppt{background:#c4461f}button.pdf{background:#c0201f}button.small{padding:4px 10px;background:#6b7785;font-size:12px}button:disabled{opacity:.5;cursor:wait}
+#preview img{width:100%;margin-top:12px;border:1px solid #c5d0dd;border-radius:6px}
+#msg{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#182b45;color:#fff;padding:11px 20px;border-radius:9px;max-width:90%}#msg.err{background:#c0201f}[hidden]{display:none!important}
+label.btn{display:inline-block;color:#fff;background:#00848a;padding:11px 18px;border-radius:9px;cursor:pointer;margin:0 6px 6px 0}

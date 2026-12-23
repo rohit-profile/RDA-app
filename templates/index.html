@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RDA Closure PPT Maker</title><link rel="stylesheet" href="/static/style.css"></head><body>
+<header><h1>RDA Audit Closure Maker</h1><p>Upload your files → choose options → download PPT / PDF</p></header><main>
+<section><h2>1. Before photos</h2><label class="drop" id="drop">📄 <span id="dropText">Drag a PDF here or click to choose</span><input type="file" id="pdf" accept=".pdf" hidden></label>
+<p>Or add your own photos (they are added after the PDF photos):</p>
+<label class="btn">🖼 Upload images<input type="file" class="beforeInput" accept="image/*" multiple hidden></label>
+<label class="btn">🗜 Upload ZIP file<input type="file" class="beforeInput" accept=".zip" hidden></label></section>
+<div id="work" hidden>
+<section><h2>2. Details (filled from the PDF, editable)</h2><div class="grid">
+<label>Page header<input id="header"></label><label>Cover store line<input id="cover"></label><label>City<input id="city"></label>
+<label>Audit date<input id="audit_date"></label><label>Closure date<input type="date" id="closure_date" value="{{today}}"></label>
+<label>Cover page<select id="show_cover"><option value="1">Yes</option><option value="">No</option></select></label></div></section>
+<section><h2>3. Layout</h2><div class="grid">
+<label>Photos per slide (Before + After)<select id="per"><option value="1">1 + 1</option><option value="2" selected>2 + 2</option><option value="3">3 + 3</option><option value="4">4 + 4</option><option value="5">5 + 5</option><option value="6">6 + 6</option></select></label>
+<label>Photo slides (0 = auto)<input type="number" id="pages" min="0" max="100" value="0"></label>
+<label>Slide size<select id="size"><option value="wide">16:9 Widescreen</option><option value="standard">4:3 Standard</option><option value="a4">A4 Landscape</option><option value="custom">Custom (inch)</option></select></label>
+<label class="custom" hidden>Width (inch)<input type="number" id="width" step="0.1" value="13.333"></label><label class="custom" hidden>Height (inch)<input type="number" id="height" step="0.1" value="7.5"></label>
+<label>Photo fitting<select id="fit"><option value="stretch">Fill box (stretch)</option><option value="fit">Original shape (fit)</option><option value="crop">Fill box (crop)</option></select></label></div></section>
+<section><h2>4. After photos (optional)</h2><p>Photos fill the ticked before photos in order (ZIP files are sorted by file name). Untick a before photo to leave it out. Empty boxes can be filled later in PowerPoint.</p>
+<label class="btn">🖼 Upload images<input type="file" class="afterInput" accept="image/*" multiple hidden></label>
+<label class="btn">🗜 Upload ZIP file<input type="file" class="afterInput" accept=".zip" hidden></label>
+<button class="small" id="clearAfter">Remove all after photos</button><div id="cards"></div></section>
+<section><h2>5. Preview & Download</h2><p id="count"></p><button data-kind="preview">👁 Preview</button><button class="ppt" data-kind="pptx">⬇ PPT</button><button class="pdf" data-kind="pdf">⬇ PDF</button><div id="preview"></div></section>
+</div></main><div id="msg" hidden></div><script src="/static/app.js"></script></body></html>
